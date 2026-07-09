@@ -103,3 +103,91 @@ Apple   🔴
 Sky     🔵
 
 Grass   🟢
+
+Mini Challenge
+
+Create this HTML:
+
+<h1>My Fruits</h1>
+
+<p class="apple">Apple</p>
+
+<p class="banana">Banana</p>
+
+<p class="grapes">Grapes</p>
+
+<button class="buy-btn">Buy Now</button>
+
+Write CSS so that:
+
+Heading → Blue
+Apple → Red
+Banana → Golden/Yellow
+Grapes → Purple
+Button:
+Green background
+White text
+Padding 10px 20px
+
+
+Project 2: Student ID Card
+
+Build a page like this:
+
++----------------------------+
+|       Student Card         |
+|                            |
+| Name : Pawan Kumar         |
+| Course : CSS               |
+| Batch : 2026               |
+|                            |
+| [ Contact Student ]        |
++----------------------------+
+HTML Requirements
+
+Use:
+
+<h1>
+<p>
+<button>
+
+Add these classes:
+
+class="student-card"
+
+class="student-name"
+
+class="student-course"
+
+class="student-batch"
+
+class="contact-btn"
+CSS Requirements
+
+Use class selectors for styling.
+
+Suggested styles:
+
+.student-card {
+    border: 2px solid black;
+    padding: 20px;
+    width: 300px;
+}
+
+.student-name {
+    color: blue;
+}
+
+.student-course {
+    color: green;
+}
+
+.student-batch {
+    color: purple;
+}
+
+.contact-btn {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+}

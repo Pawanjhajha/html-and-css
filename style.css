@@ -1,31 +1,48 @@
 /* Select the <h1> element */
-h1 {
+/* h1 {
 
-    /* Change the text color to blue */
     color: blue;
 }
 
-
-/* Select the <p> (paragraph) element */
-p {
-
-    /* Change the text color to gray */
-    color: gray;
+.apple{
+    color:red;
 }
 
+.banana{
+    color: yellow;
+}
 
-/* Select the <button> element */
-button {
+.grapes{
+    color: purple;
+}
 
-    /* Change the button background to green */
+.buy-btn{
     background-color: green;
+    color:#fff;
+    padding: 10px 20px;
+} */
 
-    /* Change the text color inside the button to white */
+/* index2.html */
+.student-card {
+    border: 2px solid black;
+    padding: 20px;
+    width: 300px;
+}
+
+.student-name {
+    color: blue;
+}
+
+.student-course {
+    color: green;
+}
+
+.student-batch {
+    color: purple;
+}
+
+.contact-btn {
+    background-color: green;
     color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
     padding: 10px 20px;
 }

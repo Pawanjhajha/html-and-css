@@ -1,0 +1,23 @@
+.student-card {
+    border: 2px solid black;
+    padding: 20px;
+    width: 300px;
+}
+
+.student-name {
+    color: blue;
+}
+
+.student-course {
+    color: green;
+}
+
+.student-batch {
+    color: purple;
+}
+
+.contact-btn {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+}
