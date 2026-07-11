@@ -1,31 +1,29 @@
-/* Select the <h1> element */
-h1 {
+.profile-card {
 
-    /* Change the text color to blue */
-    color: blue;
+    width: 80%;
+
+    border: 2px solid black;
+
+    padding: 20px;
+
+    max-width: 400px;
 }
 
+h1 {
 
-/* Select the <p> (paragraph) element */
+    color: navy;
+}
+
 p {
 
-    /* Change the text color to gray */
     color: gray;
 }
 
-
-/* Select the <button> element */
 button {
 
-    /* Change the button background to green */
     background-color: green;
 
-    /* Change the text color inside the button to white */
     color: white;
 
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
     padding: 10px 20px;
 }
