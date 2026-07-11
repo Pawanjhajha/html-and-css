@@ -1,31 +1,22 @@
-/* Select the <h1> element */
+html {
+    font-size: 30px;
+}
+
+.blog-card {
+    width: 320px;
+    border: 2px solid black;
+    padding: 20px;
+}
+
 h1 {
-
-    /* Change the text color to blue */
-    color: blue;
+    font-size: 2rem;
 }
 
-
-/* Select the <p> (paragraph) element */
 p {
-
-    /* Change the text color to gray */
-    color: gray;
+    font-size: 1rem;
 }
 
-
-/* Select the <button> element */
 button {
-
-    /* Change the button background to green */
-    background-color: green;
-
-    /* Change the text color inside the button to white */
-    color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
+    font-size: 1rem;
+    padding: 0.75em 1.5em;
 }
