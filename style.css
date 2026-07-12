@@ -11,21 +11,14 @@ p {
 
     /* Change the text color to gray */
     color: gray;
+    border: 1px solid red;
+    border-radius: 999px;
+
 }
 
 
 /* Select the <button> element */
 button {
 
-    /* Change the button background to green */
-    background-color: green;
-
-    /* Change the text color inside the button to white */
-    color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
+   border-radius: 20px;
 }
