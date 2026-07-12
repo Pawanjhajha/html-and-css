@@ -1,31 +1,3 @@
-/* Select the <h1> element */
-h1 {
-
-    /* Change the text color to blue */
-    color: blue;
-}
-
-
-/* Select the <p> (paragraph) element */
 p {
-
-    /* Change the text color to gray */
-    color: gray;
-}
-
-
-/* Select the <button> element */
-button {
-
-    /* Change the button background to green */
-    background-color: green;
-
-    /* Change the text color inside the button to white */
-    color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
+    text-decoration: line-through;
 }
