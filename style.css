@@ -11,6 +11,7 @@ p {
 
     /* Change the text color to gray */
     color: gray;
+    text-shadow: 2px 2px 5px gray;
 }
 
 
