@@ -1,31 +1,30 @@
-/* Select the <h1> element */
-h1 {
-
-    /* Change the text color to blue */
-    color: blue;
+* {
+    box-sizing: border-box;
 }
 
-
-/* Select the <p> (paragraph) element */
-p {
-
-    /* Change the text color to gray */
-    color: gray;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
 }
 
+.skills {
+    display: flex;
 
-/* Select the <button> element */
-button {
+    flex-wrap: wrap;
 
-    /* Change the button background to green */
-    background-color: green;
+    gap: 20px;
+}
 
-    /* Change the text color inside the button to white */
+.skill {
+    width: 140px;
+    padding: 18px;
+
+    background: #4facfe;
     color: white;
 
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
+    text-align: center;
+
+    border-radius: 10px;
+
+    font-weight: bold;
 }
