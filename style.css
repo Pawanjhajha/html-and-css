@@ -1,31 +1,17 @@
-/* Select the <h1> element */
-h1 {
-
-    /* Change the text color to blue */
-    color: blue;
+.container {
+  display: flex;
+  width: 250px;
+  border: 2px solid #333;
 }
 
-
-/* Select the <p> (paragraph) element */
-p {
-
-    /* Change the text color to gray */
-    color: gray;
+.item {
+  width: 120px;
+  padding: 20px;
+  background: steelblue;
+  color: white;
+  border: 1px solid red;
 }
 
-
-/* Select the <button> element */
-button {
-
-    /* Change the button background to green */
-    background-color: green;
-
-    /* Change the text color inside the button to white */
-    color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
-}
+.one   { flex-shrink: 1; }
+.two   { flex-shrink: 2; }
+.three { flex-shrink: 1; }
