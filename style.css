@@ -1,31 +1,13 @@
-/* Select the <h1> element */
-h1 {
-
-    /* Change the text color to blue */
-    color: blue;
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100px 200px;
+    gap: 10px;
 }
 
-
-/* Select the <p> (paragraph) element */
-p {
-
-    /* Change the text color to gray */
-    color: gray;
-}
-
-
-/* Select the <button> element */
-button {
-
-    /* Change the button background to green */
-    background-color: green;
-
-    /* Change the text color inside the button to white */
-    color: white;
-
-    /* Add space inside the button
-       10px = top & bottom
-       20px = left & right
-    */
-    padding: 10px 20px;
+.box {
+    background: lightblue;
+    border: 1px solid black;
+    text-align: center;
+    padding-top: 35px;
 }
